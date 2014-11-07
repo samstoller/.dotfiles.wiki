@@ -6,7 +6,7 @@ For **each** host you wish to manage, you will want to install the following too
 
 As stated before, we are also going to be using a Git hosted-repository service like GitHub, but any one will do as long as you have the ability to set up private repositories. You will want at least one private repository in which to store your secrets (.my.cnf, github user info, AWS keys, etc.).
 
-<span style="color:red">Note:</span> You can substitute any VCS system in place of git but I will only cover git and GitHub in this wiki.
+**NOTE:** You can substitute any VCS system in place of git but I will only cover git and GitHub in this wiki.
 
 Git should be installed by default on most modern *NIX machines and is most likely installed already on all your hosts. Should it not, see [Installing Git](http://git-scm.com/book/en/Getting-Started-Installing-Git) for instructions.
 
