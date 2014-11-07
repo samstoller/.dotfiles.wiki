@@ -17,13 +17,15 @@ $ mkrc    # Register (bless) a file
 $ rcup    # Symlink all (or specified) files
 $ rcdn    # Remove a symlinked file
 ```
+The most basic use of rcm is to use it to batch symlink the dotfiles from the repository directory to your homedir.
+
 First, you register (or bless) files into the manager:
 ```bash
 $ mkrc ~/.bashrc ~/.vimrc ~/.gitconfig
 ```
-Once registered, you can have rcm symlink all of the dotfiles back to the homedir:
+Once registered, run one command to symlink all the files:
 ```bash
-$ rcup -v   # Verbose echos link details
+$ rcup -v   # -v echos link details
 ```
 To view a list of all registered files:
 ```bash
