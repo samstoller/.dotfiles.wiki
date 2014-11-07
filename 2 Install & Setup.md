@@ -25,7 +25,7 @@ Now that we have the relevant tools installed, let's define a repository schema:
 
 By default, rcm is configured to look for dotfiles in the ~/.dotfiles directory, so it makes sense for this to also be the name and location of your core repo. If you want to change these settings, you will need to configure rcm (edit the DOTFILES_DIR setting in the .rcrc file). Please read the rcm docs for more info on this. Going forward this tutorial will assume the above naming schema.
 
-One varation on this setup is to omit the second repository for your private files. You can simply continue to maintain your secrets and private files as you currently are. If that is the case you will just leave your secrets alone and ignore any part of this tutorial that deals with the .dotfile-private repo.
+One variation on this setup is to omit the second repository for your private files. You can simply continue to maintain your secrets and private files as you currently are. If that is the case you will just leave your secrets alone and ignore any part of this tutorial that deals with the .dotfile-private repo.
 
 ### Public vs. private
 If you don't wish to share your dotfiles with the world, a _private_ .dotfiles repository is perfectly fine and then you wouldn't need to worry about sharing secrets publically and could omit the second repository. Choice is yours. Just please, for the love of the internet, don't store your secrets in a public repository, mmk?
