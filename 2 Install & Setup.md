@@ -4,7 +4,7 @@ For **each** host you wish to manage, you will want to install the following too
 * [git](http://git-scm.com/downloads): A VCS
 * [rcm](https://github.com/thoughtbot/rcm): A command-line management suite for dotfiles
 
-For this implemention, we are also going to be using a Git hosted-repository service like GitHub, but any one will do as long as you have the ability to set up private repositories. You will want at least one private repository in which to store your secrets (.my.cnf, github user info, AWS keys, etc.).
+As stated before, we are also going to be using a Git hosted-repository service like GitHub, but any one will do as long as you have the ability to set up private repositories. You will want at least one private repository in which to store your secrets (.my.cnf, github user info, AWS keys, etc.).
 
 <span style="color:red">Note:</span> You can substitute any VCS system in place of git but I will only cover git and GitHub in this wiki.
 
