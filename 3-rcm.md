@@ -17,18 +17,19 @@ $ mkrc    # Register (bless) a file
 $ rcup    # Symlink all (or specified) files
 $ rcdn    # Remove a symlinked file
 ```
-You first register (or bless) files into the manager:
+First, you register (or bless) files into the manager:
 ```bash
-$ cd ~
-$ mkrc .bashrc .vimrc .gitconfig
+$ mkrc ~/.bashrc ~/.vimrc ~/.gitconfig
+```
+Once registered, you can have rcm symlink all of the dotfiles back to the homedir:
+```bash
+$ rcup -v   # Verbose echos link details
+```
+To view a list of all registered files:
+```bash
 $ lsrc
+$ lsrc -vvv   # Really verbose
 ```
-Once registered with rcm, you can batch apply commands to the group of files, like creating all of the symlinks back to the homedir:
-```bash
-$ rcup -v   # Make links and echo details
-```
-And that's it for now since to start you won't need to do much more than register your files and make the symlinks. 
-
 ## Useful Features
 
 
