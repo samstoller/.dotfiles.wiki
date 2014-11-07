@@ -10,7 +10,7 @@ As stated before, we are also going to be using a Git hosted-repository service 
 
 Git should be installed by default on most modern *NIX machines and is most likely installed already on all your hosts. Should it not, see [Installing Git](http://git-scm.com/book/en/Getting-Started-Installing-Git) for instructions.
 
-rcm is available on OSX as a brew package (see below) and other flavors of *NIX. The rcm project home has good instructions both [here](https://github.com/thoughtbot/rcm) and [here](https://github.com/thoughtbot/rcm/blob/master/INSTALL).
+rcm is available on OSX as a brew package (see below) and other flavors of *NIX. If you are not a Homebrew user, the [rcm project home](https://github.com/thoughtbot/rcm) has ample instructions.
 ```bash
 ## Easy OSX install via Homebrew
 $ brew install git
