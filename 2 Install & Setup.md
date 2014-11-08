@@ -27,9 +27,9 @@ By default, rcm is configured to look for dotfiles in the ~/.dotfiles directory,
 
 This wiki also assumes you do not have an existing .dotfiles directory and that you are not currently using another system to manage your dotfiles. If so, again, you will need to refer to the rcm docs for guidance or start fresh.
 
-If you would prefer to not commit your private dotfiles to ANY repository, you can simply continue to maintain your secrets and private files as you currently are. If that is the case you will just leave your secrets alone and ignore any part of this tutorial that deals with the .dotfile-private repo.
+If you would prefer to not to handle private dotfiles at this time, you can simply continue to maintain your secrets and private files as you currently are. If that is the case you will just leave your private files and ignore any part of this tutorial that deals with the .dotfiles-private repo.
 
 ### Public vs. private
 If you don't wish to share your dotfiles with the world, a _private_ .dotfiles repository is perfectly fine. Choice is yours. Just please, for the love of the internet, **don't store your secrets in a public repository**, mmk?
 
-In the case of a private .dotfiles, you may be tempted to omit the .dotfiles-private directory altogether and you could as you wouldn't be submitting secrets to a public repo. However, one thing to keep in mind is that if you decide to change from a private to public repo in the future, **your secrets and keys would still be available in your git history**. For this reason and to follow best practices, I recommend keeping your secrets separated from your the rest of your files regardless of your visibility settings.
+In the case of a private .dotfiles, you may be tempted to omit the .dotfiles-private directory altogether as you wouldn't be submitting secrets to a public repo anymore. However, one thing to keep in mind is that if you decide to change from a private to public repo in the future, **your secrets and keys would still be available in your git history**. For this reason and to follow best practices, I recommend keeping your secrets separated from your the rest of your files regardless of your visibility settings.
