@@ -70,7 +70,7 @@ TAGS="freebsd development email git laptop gmail"
 
 **NOTE:** The ```rcrc``` file is often a good candidate for a host-specific file, since the settings listed in there are often specific to a single machine (like HOSTNAME).
 
-If you didn't catch that above note, it means that the rcm configuration file should be put under dotfile management. For example:
+If you didn't catch that above note, it means that the rcm configuration file should be put under dotfile management as well. For example:
 ```bash
 ## Register an .rcrc file that contains public settings for all hosts
 $ mkrc ~/.rcrc
