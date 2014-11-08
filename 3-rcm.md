@@ -38,17 +38,22 @@ By default, with no arguments, rcup will bless files into the ~/.dotfiles direct
 ## Bless file to a specific directory
 $ mkrc -d ~/.dotfiles-other .vimrc
 
+## Bless file to multiple directories
+$ mkrc -d ~/.dotfiles-other -d ~/.dotfiles-special .vimrc
+
 ## Bless file and tag it with 'work'
 $ mkrc -t work .vimrc
 
-## Bless a host-specific files
+## Bless a host-specific file
 $ mkrc -o .vimrc               # -o = $HOSTNAME
-$ mkrc -B my-hostname .vimrc   # -B = custom hostname
-```
-By using the tagging and host features of rcm, you can create highly customized dotfile configurations for each one of your machines as we will see later.
+$ mkrc -B my-hostname .vimrc   # -B = custom hostname, implies -o
 
-These are the main features we will be using to configure our dotfiles however rcm has many more features not covered here. Please refer to the rcm project docs and manpages for more.
+## Combine any of the above flags
+$ mkrc -d ~/.dotfiles-other -t 'editors' -o .vimrc
+```
+By using the tagging and host features of rcm, you can create highly customized dotfile configurations for each one of your machines. These are the main features we will be using to configure our dotfiles a bit later.
 
 ## Configuration
 
-rcm has many features not covered here. Please refer to the rcm project docs and manpages for more.
+## Other Features
+rcm has many features not covered here such as pre and post hooks. Please refer to the rcm project docs and manpages for more.
