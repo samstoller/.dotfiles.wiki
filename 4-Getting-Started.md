@@ -14,23 +14,30 @@ $ git init
 $ ...
 ```
 ## Bless the dotfiles
-It's now time to decide which files to manage and put into the dotfiles system. Take a look at the available files, view them if necessary to determine if they have sensitive information and then bless them into the appropriate repository.
-
-rcm does not yet support dotfiles that don't begin with a dot, so files that can be included are:
+rcm does not yet support dotfiles that don't begin with a dot, so the only files that can be included are:
 * Any ```*rc``` files that begin with a dot
 * Any other configuration files that begin with a dot
 
+It's now time to decide which files to manage and put into the dotfiles system. Take a look at the available files, view them if necessary to determine their content and then bless them into the appropriate repository. Remember to look for private and host-specific files and information and use the appropriate flags:
+* -d DIR
+* -B HOST
+* -t TAG
 ```bash
+
+For example:
 ## Gaze upon your awesome dotfiles
 $ ls -a
+$ less .gitconfig
 
-## Bless files the public repo (.dotfiles)
+## Bless files to the public repo (.dotfiles)
 $ mkrc .bashrc .vimrc .screenrc .gitconfig
 
-## Bless files into the private repo (.dotfiles-private)
+## Bless files to the private repo (.dotfiles-private)
 $ mkrc -d .dotfiles-private/ .privaterc
 
-## Bless files into the
-$ mkrc -o .rcrc
-$ mkrc -B my-hostname .rcrc
+## Bless files to the private repo for the current host
+$ mkrc -d .dotfiles-private/ -o .my.cnf
+
+## Bless files to the public repo for a specific host
+$ mkrc -B my-custom-host .rcrc
 ```
