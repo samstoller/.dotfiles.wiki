@@ -45,5 +45,10 @@ $ mkrc -t work .vimrc
 $ mkrc -o .vimrc               # -o = $HOSTNAME
 $ mkrc -B my-hostname .vimrc   # -B = custom hostname
 ```
+By using the tagging and host features of rcm, you can create highly customized dotfile configurations for each one of your machines as we will see later.
+
+These are the main features we will be using to configure our dotfiles however rcm has many more features not covered here. Please refer to the rcm project docs and manpages for more.
 
 ## Configuration
+
+rcm has many features not covered here. Please refer to the rcm project docs and manpages for more.
