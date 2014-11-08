@@ -54,6 +54,31 @@ $ mkrc -d ~/.dotfiles-other -t 'editors' -o .vimrc
 By using the tagging and host features of rcm, you can create highly customized dotfile configurations for each one of your machines. These are the main features we will be using to configure our dotfiles a bit later.
 
 ## Configuration
+rcm supports a number of configuration variables defined in a an ```.rcrc``` file. Options range from defining the default tags to specifying the dotfile directory location. Some basic examples are:
+```bash
+## Define multiple dotfile directories
+## Dirs listed first take precedence
+DOTFILES_DIRS=".dotfiles-more .dotfiles-other .dotfiles"
+
+## Define a specific hostname for machine
+## * See note below
+HOSTNAME="my-hostname"
+
+## Define tags
+TAGS="freebsd development email git laptop gmail"
+```
+
+**NOTE:** The ```rcrc``` file is often a good candidate for a host-specific file, since the settings listed in there are often specific to a single machine (like HOSTNAME).
+
+If you didn't catch that above note, it means that the rcm configuration file should be put under dotfile management. For example:
+```bash
+## Register an .rcrc file that contains public settings for all hosts
+$ mkrc ~/.rcrc
+
+## Register an .rcrc file for a current host
+## Will override public .rcrc file not cascade
+$ mkrc -o ~/.rcrc
+```
 
 ## Other Features
 rcm has many features not covered here such as pre and post hooks. Please refer to the rcm project docs and manpages for more.
