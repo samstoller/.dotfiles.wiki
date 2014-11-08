@@ -1,5 +1,10 @@
+## Choose a host
+When you are configuring your dotfiles for the first time, you will be doing most of the work up-front and then you can login to the rest of your hosts and clone the project easily. So it makes sense to choose the host you use most frequently or the one with the most accurate and up-to-date dotfiles.
+
 ## Init the repos
-Go ahead and login to your primary host, cd to the working area and init the dotfile repos. You can either clone from bare repos or you can create new local directories and define the remote origin and push at a later time. For this tutorial we are assuming you have working knowledge of git and will handle the implementation and management of the repos however you see fit:
+First, as a word of caution, I would backup my existing dotfiles. You can always delete the backups once you have properly tested your dotfile setup and committed your changes.
+
+Next, go to the working area (your homedir) and init the dotfile repos. You can either clone from bare repos or you can create new local directories, define the remote origin and push at a later time. For this tutorial we are assuming you have working knowledge of git and will handle the implementation and management of the repos however you see fit:
 
 ```bash
 ## Clone your bare repos
@@ -33,11 +38,38 @@ $ less .gitconfig
 $ mkrc .bashrc .vimrc .screenrc .gitconfig
 
 ## Bless files to the private repo (.dotfiles-private)
-$ mkrc -d .dotfiles-private/ .privaterc
+$ mkrc -d ~/.dotfiles-private/ .privaterc
 
 ## Bless files to the private repo for the current host
-$ mkrc -d .dotfiles-private/ -o .my.cnf
+$ mkrc -d ~/.dotfiles-private/ -o .my.cnf
 
 ## Bless files to the public repo for a specific host
 $ mkrc -B my-custom-host .rcrc
+
+## Bless files to a custom repo with a tag
+$ mkrc -d ~/.dotfiles-other -t other .otherrc
+```
+Once you have blessed some files, inspect your homedir. You should see your configuration files are now symlinks to files within the .dotfiles and .dotfiles-private directories.
+
+## Add a custom global rcrc file
+
+
+## Test your setup
+Spawn a new login shell, make sure there are no errors and that everything is working correctly. Use the following tools to debug:
+```bash
+$ lsrc -vvv  # What files are registered with rcm?
+$ rcup -vvv  # Verify symlinks, recreate if necessary
+```
+## Commit the repositories
+Once everything looks hunky-dory, it's time to commit and push:
+```bash
+$ cd ~/.dotfiles
+$ git add .
+$ git ci
+$ git push
+...
+
+## Do the same for any other repos
+$ cd ~/.dotfiles-private
+...
 ```
