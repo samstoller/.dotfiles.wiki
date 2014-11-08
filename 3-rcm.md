@@ -32,7 +32,18 @@ To view a list of all registered files:
 $ lsrc
 $ lsrc -vvv   # Really verbose
 ```
-## Useful Features
+## Blessing Files
+By default, with no arguments, rcup will bless files into the ~/.dotfiles directory. However, mkrc supports many useful options:
+```bash
+## Bless file to a specific directory
+$ mkrc -d ~/.dotfiles-other .vimrc
 
+## Bless file and tag it with 'work'
+$ mkrc -t work .vimrc
+
+## Bless a host-specific files
+$ mkrc -o .vimrc               # -o = $HOSTNAME
+$ mkrc -B my-hostname .vimrc   # -B = custom hostname
+```
 
 ## Configuration
