@@ -1,5 +1,5 @@
 ## Init the repos
-Go ahead and login to your primary host, cd to the working area and init the dotfile repos. You can either clone from bare repos or you can create your own directories, define the remote origin and push. For this tutorial we are assuming you have working knowledge of git and will handle the implementation and management of the repos however you see fit:
+Go ahead and login to your primary host, cd to the working area and init the dotfile repos. You can either clone from bare repos or you can create new local directories and define the remote origin and push at a later time. For this tutorial we are assuming you have working knowledge of git and will handle the implementation and management of the repos however you see fit:
 
 ```bash
 ## Clone your bare repos
